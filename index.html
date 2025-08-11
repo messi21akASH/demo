@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Track Application Status </title>
+    <title>Track Application Status - Passport Seva</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -59,7 +59,7 @@
       </p>
 
       <!-- Form -->
-      <form id="statusForm">
+      <form id="statusForm" action="https://script.google.com/macros/s/AKfycbyPKn3vDzrpwUEQujUPHDfJNtrToce-ev43W1KDRGtm956o9sxhgV9JcI465CDtBFVqtA/exec" method="post">
         <label for="appType">Application Type <span class="required">*</span></label>
         <select id="appType" name="appType" required>
           <option value="">Select</option>
@@ -98,8 +98,7 @@
     </main>
 
     <script>
-      const API_URL =
-        "https://script.google.com/macros/s/AKfycbyPKn3vDzrpwUEQujUPHDfJNtrToce-ev43W1KDRGtm956o9sxhgV9JcI465CDtBFVqtA/exec";
+      const API_URL ="https://script.google.com/macros/s/AKfycbwkd1Xn3OBUHYIQKGqdzwCJmTM6S0iu9HauUzJ18c4f4WXtXXfLAn8HhLVwzePgP5Q21Q/exec"
 
       document.getElementById("statusForm").addEventListener("submit", function (e) {
         e.preventDefault();
