@@ -1,140 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Track Application Status - Passport Seva</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <!-- Header Bar -->
-    <div class="top-bar">
-      <span>Sunday, August 10, 2025 | 22:53:14</span>
-      <div class="top-links">
-        <a href="#">Skip to Main Content</a>
-        <a href="#">Screen Reader Access</a>
-        <a href="#">Sitemap</a>
-        <a href="#">A-</a>
-        <a href="#">A</a>
-        <a href="#">A+</a>
-        <a href="#">हिंदी</a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track Application Status - Passport Seva</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header Bar -->
+  <div class="top-bar">
+    <span>Sunday, August 10, 2025 | 22:53:14</span>
+    <div class="top-links">
+      <a href="#">Skip to Main Content</a>
+      <a href="#">Screen Reader Access</a>
+      <a href="#">Sitemap</a>
+      <a href="#">A-</a>
+      <a href="#">A</a>
+      <a href="#">A+</a>
+      <a href="#">हिंदी</a>
+    </div>
+  </div>
+
+  <!-- Logo and Nav -->
+  <header>
+    <div class="logo">
+      <img src="logo-placeholder.png" alt="Passport Seva Logo" />
+      <div>
+        <h2>Passport Seva</h2>
+        <p>Ministry of External Affairs, Government of India</p>
       </div>
     </div>
-
-    <!-- Logo and Nav -->
-    <header>
-      <div class="logo">
-        <img src="logo-placeholder.png" alt="Passport Seva Logo" />
-        <div>
-          <h2>Passport Seva</h2>
-          <p>Ministry of External Affairs, Government of India</p>
-        </div>
-      </div>
-      <div class="nav-actions">
-        <button class="login-btn">Login</button>
-        <button class="register-btn">Register</button>
-      </div>
-    </header>
-
-    <!-- Navigation Menu -->
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">About Us</a>
-      <a href="#">Passport Offices</a>
-      <a href="#">Services</a>
-      <a href="#">Useful Links</a>
-      <a href="#">Contact Us</a>
-    </nav>
-
-    <!-- Breadcrumb -->
-    <div class="breadcrumb">
-      <a href="#">Home</a> &gt; <a href="#">Services</a> &gt; Track Application Status
+    <div class="nav-actions">
+      <button class="login-btn">Login</button>
+      <button class="register-btn">Register</button>
     </div>
+  </header>
 
-    <!-- Main Content -->
-    <main>
-      <h1>Track Application Status</h1>
-      <p>
-        Fields marked with asterisk (<span class="required">*</span>) are mandatory.
-      </p>
+  <!-- Navigation Menu -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Passport Offices</a>
+    <a href="#">Services</a>
+    <a href="#">Useful Links</a>
+    <a href="#">Contact Us</a>
+  </nav>
 
-      <!-- Form -->
-      <form id="statusForm" action="https://script.google.com/macros/s/AKfycbyPKn3vDzrpwUEQujUPHDfJNtrToce-ev43W1KDRGtm956o9sxhgV9JcI465CDtBFVqtA/exec" method="post">
-        <label for="appType">Application Type <span class="required">*</span></label>
-        <select id="appType" name="appType" required>
-          <option value="">Select</option>
-          <option value="passport">Passport Application</option>
-          <option value="other">Other</option>
-        </select>
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="#">Home</a> &gt; <a href="#">Services</a> &gt; Track Application Status
+  </div>
 
-        <label for="formNumber">Form Number <span class="required">*</span></label>
-        <input
-          type="text"
-          id="formNumber"
-          name="formNumber"
-          placeholder="Enter your form number"
-          required
-        />
+  <!-- Main Content -->
+  <main>
+    <h1>Track Application Status</h1>
+    <p>Fields marked with asterisk (<span class="required">*</span>) are mandatory.</p>
 
-        <label for="phoneNumber">Phone Number <span class="required">*</span></label>
-        <input
-          type="tel"
-          id="phoneNumber"
-          name="phoneNumber"
-          placeholder="Enter your phone number"
-          required
-        />
+    <!-- Form -->
+    <form id="statusForm" action="https://script.google.com/macros/s/AKfycbzkB2LAR8S6sGwXftzNAviYjwnraJIA2ckPyGqVrQPd8dKBWOCazXQ19OdRE0dIDU9KAg/exec" method="post">
+      <label for="appType">Application Type <span class="required">*</span></label>
+      <select id="appType" name="appType" required>
+        <option value="">Select</option>
+        <option value="passport">Passport Application</option>
+        <option value="other">Other</option>
+      </select>
 
-        <div class="form-buttons">
-          <button type="submit" class="primary">
-            Track Application Status
-          </button>
-          <button type="reset" class="secondary">Clear</button>
-        </div>
-      </form>
+      <label for="formNumber">Form Number <span class="required">*</span></label>
+      <input type="text" id="formNumber" name="formNumber" placeholder="Enter your form number" required />
 
-      <!-- Result message -->
-      <div id="result" class="result-box" style="display: none"></div>
-    </main>
+      <label for="phoneNumber">Phone Number <span class="required">*</span></label>
+      <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Enter your phone number" required />
 
-    <script>
-      const API_URL ="https://script.google.com/macros/s/AKfycbwkd1Xn3OBUHYIQKGqdzwCJmTM6S0iu9HauUzJ18c4f4WXtXXfLAn8HhLVwzePgP5Q21Q/exec"
+      <div class="form-buttons">
+        <button type="submit" class="primary">Track Application Status</button>
+        <button type="reset" class="secondary">Clear</button>
+      </div>
+    </form>
 
-      document.getElementById("statusForm").addEventListener("submit", function (e) {
-        e.preventDefault();
+    <!-- Result message -->
+    <div id="result" class="result-box" style="display: none"></div>
+  </main>
 
-        const data = {
-          appType: document.getElementById("appType").value.trim(),
-          formNumber: document.getElementById("formNumber").value.trim(),
-          phoneNumber: document.getElementById("phoneNumber").value.trim(),
-        };
+  <script>
+    const API_URL = "https://script.google.com/macros/s/AKfycbzkB2LAR8S6sGwXftzNAviYjwnraJIA2ckPyGqVrQPd8dKBWOCazXQ19OdRE0dIDU9KAg/exec"
 
-        if (!data.appType || !data.formNumber || !data.phoneNumber) {
+    document.getElementById("statusForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const data = new URLSearchParams(new FormData(this));
+
+      fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: data.toString(), // This converts the data into application/x-www-form-urlencoded format
+      })
+        .then((res) => res.text())
+        .then((response) => {
           document.getElementById("result").style.display = "block";
           document.getElementById("result").innerHTML =
-            '<p style="color:red;">Please fill in all fields.</p>';
-          return;
-        }
-
-        fetch(API_URL, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(data),
+            '<p style="color:green;">Data saved successfully!</p>';
+          this.reset();
         })
-          .then((res) => res.json())
-          .then(() => {
-            document.getElementById("result").style.display = "block";
-            document.getElementById("result").innerHTML =
-              '<p style="color:green;">Data saved successfully!</p>';
-            document.getElementById("statusForm").reset();
-          })
-          .catch((err) => {
-            console.error("Error:", err);
-            document.getElementById("result").style.display = "block";
-            document.getElementById("result").innerHTML =
-              '<p style="color:red;">Error saving data.</p>';
-          });
-      });
-    </script>
-  </body>
+        .catch((err) => {
+          console.error("Error:", err);
+          document.getElementById("result").style.display = "block";
+          document.getElementById("result").innerHTML =
+            '<p style="color:red;">Error saving data.</p>';
+        });
+    });
+  </script>
+</body>
 </html>
